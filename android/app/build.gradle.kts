@@ -8,7 +8,10 @@ plugins {
 android {
     namespace = "com.example.aula1"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    
+    // CORREÇÃO: Sobrescrevendo a versão do NDK para resolver o conflito.
+    // A versão 27.0.12077973 é a mais alta exigida pelos plugins (sqflite_android e path_provider_android).
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11

@@ -1,3 +1,4 @@
+import 'package:aula1/tela_home.dart';
 import 'package:aula1/tela_login.dart';
 import 'package:flutter/material.dart';
 import 'exemplo.dart';
@@ -13,7 +14,7 @@ class meuApp extends StatelessWidget{
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Meu app Flutter',
-      home: telaLogin(),
+      home: telaHome(),
     );
   }
 
